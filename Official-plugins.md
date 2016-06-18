@@ -1,4 +1,5 @@
-Plugin coex-plugin-task-pidgin
+# Plugins
+## Plugin coex-plugin-task-pidgin
 
 * collects user correspondence and a list of his contacts, instant messenger logs.
 
