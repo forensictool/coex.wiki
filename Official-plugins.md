@@ -11,4 +11,5 @@ Sources: https://github.com/tusur-coex/coex-plugin-task-pidgin
 * Plugin for search git repositories in the file system
 
 Sources: https://github.com/tusur-coex/coex-plugin-task-searchgitrepo/
+
 Release: https://github.com/tusur-coex/coex-plugin-task-searchgitrepo/releases/tag/v0.1.1
